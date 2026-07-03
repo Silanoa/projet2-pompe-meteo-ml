@@ -1,0 +1,12 @@
+{
+  "tb_host": "eu.thingsboard.cloud",
+  "tb_mqtt_port": 1883,
+  "ml_agent_token": "TOKEN_APPAREIL_AGENT_ML",
+  "pump_device_id": "UUID_APPAREIL_SERRE_ESP32",
+  "tb_username": "email@exemple.fr",
+  "tb_password": "mot_de_passe_thingsboard",
+  "prediction_interval_sec": 60,
+  "sim_start_row_index": 0,
+  "humidity_irrigation_threshold": 0.72,
+  "auto_irrigation_enabled": true
+}

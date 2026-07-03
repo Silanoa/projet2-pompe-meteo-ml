@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "author": "IoT-Master1",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -143.7,
+      "left": 13.8,
+      "attrs": { "temperature": "25.2", "humidity": "83" }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "relay1",
+      "top": 48,
+      "left": 288,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pumpLed",
+      "top": 28.8,
+      "left": -172.8,
+      "attrs": { "color": "blue", "label": "Pompe" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 28.8,
+      "left": -240,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:SDA", "esp:18", "green", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.2", "black", [ "v0" ] ],
+    [ "esp:26", "relay1:IN", "green", [ "v0" ] ],
+    [ "esp:5V", "relay1:VCC", "red", [ "v0" ] ],
+    [ "esp:5V", "relay1:COM", "red", [ "v0" ] ],
+    [ "esp:GND.1", "relay1:GND", "black", [ "v0" ] ],
+    [ "relay1:NO", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "pumpLed:A", "green", [ "v0" ] ],
+    [ "pumpLed:C", "esp:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

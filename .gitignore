@@ -1,0 +1,6 @@
+secrets.h
+config/thingsboard_config.json
+__pycache__/
+*.pyc
+.venv/
+data/weather_clean.csv
