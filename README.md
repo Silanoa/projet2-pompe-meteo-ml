@@ -23,5 +23,3 @@ copy wokwi\secrets.example.h wokwi\secrets.h
 3. Lancer Wokwi (`wokwi/`)
 4. `python agents\orchestrator.py --cycles 10`
 5. Importer `dashboard/irrigation_serre.json` (UUID dans `entityAliases` ou script `build_irrigation_dashboard.py`)
-
-Guide complet : `readme/README_chapitre3.md` → Partie C.
